@@ -1,0 +1,107 @@
+/* element selector */
+h1{
+    color: blue;
+    color: blueviolet;
+    color: green;
+    font-size: 50px;
+    font-family: cursive;
+    font-weight: lighter;
+    font-style: italic;
+}
+
+/* id selector */
+
+#para1{
+    color: rgb(255, 0, 212);
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 5px;
+    outline-color: green;
+    outline-style: solid;
+    outline-width: thick;
+    /* outline-width: thin; */
+    outline-offset: 15px;
+    border: 1px solid black;
+    margin-top: 5px;
+    
+}
+
+#para2{
+    color: green;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* class selector */
+.con1{
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    height: 100px;
+  padding-top: 30px;
+  padding-bottom:30px ;
+  padding-left: 12px;
+}
+.para{
+    color: brown;
+}
+
+body{
+    background-color: antiquewhite;
+    /* background-image: url("image.png");
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-repeat: no-repeat;
+    background-repeat: round;
+    background-attachment: fixed;
+    background-attachment: scroll;
+    background-position: right top;
+    background-position: left top;
+    */
+} 
+
+/* background shorthand */
+/* body{
+    background: url("image.png") round fixed right top;
+} */
+
+.box{
+    border-left: 50px solid black;
+    border-right: 20px solid black;
+    border-top: 20px solid black;
+    border-bottom: 20px solid black;
+
+    border: 50px solid;
+    border-style: solid;
+    border-color: rgb(74, 45, 202);
+    /* margin-left:100px;
+    margin-right: 1200px;
+    margin: 20px; */
+    /* padding-bottom: 20px;
+    padding-top: 20px; */
+    padding: 40px 20px 20px 20px;
+    border-radius: 50px;
+    margin: 30px 1000px 20px 20px;
+    padding: 100px 20px 20px 20px;
+    border-radius: 20px;
+    
+}
+
+#box-text{
+    color: black;
+    text-align: end;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: underline dotted;
+    
+}
+ 
+
+
+
+
+
+
+
+
